@@ -1,15 +1,23 @@
-Welcome to the layaair wiki!
+![laya logo](http://img.ptcms.csdn.net/article/201503/18/550928081e39f_middle.jpg)
 
- * [Roadmap](https://github.com/layabox/layaair/wiki/Roadmap)
+**Welcome to the layaair wiki!**
 
-Languages Documentation:
+_LayaAir is a dedicated API for games and multimedia routines modules. It can be integrated from different ECMAScript standard language ( ActionScript 3.0, JavaScript and TypeScript )._
+
+**Languages Documentation:**
  * [ActionScript 3.0](https://github.com/layabox/layaair/wiki/ActionScript3)
  * [TypeScript](https://github.com/layabox/layaair/wiki/TypeScript)
  * [JavaScript](https://github.com/layabox/layaair/wiki/Javascript)
 
-Tools Documentation:
+**Tools Documentation:**
  * [FBX exporter](https://github.com/openfl/lime/wiki/FBX)
  * [Unity3D Plugin](https://github.com/openfl/lime/wiki/U3D)
  * Flash
 
-F.A.Q.
+**Sample & Tutorials:**
+ * [LayaDev Center](http://layaair.ldc.layabox.com/demo/index.html#3DBase_SkinAnimation_MultiSubMeshSample)
+
+**Todo :**
+ * [Roadmap](https://github.com/layabox/layaair/wiki/Roadmap)
+
+**F.A.Q.**
