@@ -12,7 +12,6 @@ _LayaAir is a dedicated API for games and multimedia routines modules. It can be
 **Tools Documentation:**
  * [FBX exporter](https://github.com/layabox/layaair/wiki/FBX)
  * [Unity3D Plugin](https://github.com/layabox/layaair/wiki/Unity3D)
- * Flash
 
 **Sample & Tutorials:**
  * [LayaDev Center](http://layaair.ldc.layabox.com/demo/index.html#3DBase_SkinAnimation_MultiSubMeshSample)
