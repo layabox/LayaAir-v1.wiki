@@ -53,6 +53,8 @@ package
 ```
 
  * Display 2D image : 
+  - add your asset ressource `layabox.png` in `bin/h5/` folder
+  - then write the following code : 
 ```as3
 package
 {
@@ -68,7 +70,7 @@ package
 
             var ape:Sprite = new Sprite();
             //Loading our monkey
-            ape.loadImage("res/apes/monkey2.png", 220, 128);
+            ape.loadImage("layabox.png", 220, 128);
 
             Laya.stage.addChild(ape);
         }
