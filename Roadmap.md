@@ -1,7 +1,7 @@
 **LayaAir RoadMap**
 
 _Our API is constantly improved and new features to come. Here is our progress status development.
-You can share  idea, report us bugs, or any technical support at: [http://ask.layabox.com](http://ask.layabox.com)_
+You can share  idea, report bugs, or technical support at: [http://ask.layabox.com](http://ask.layabox.com)_
 
 **LayaAir**
   * Next release : 
