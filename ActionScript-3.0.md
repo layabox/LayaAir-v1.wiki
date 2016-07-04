@@ -1,4 +1,4 @@
-**Getting start with LayaAir ActionScript 3.0**
+**Getting started with LayaAir ActionScript 3.0**
 
 _ActionScript is an object-oriented programming language originally developed by Macromedia Inc. (since merged into Adobe Systems).
 Used primarily for the development software targeting the Adobe Flash Player platform and web pages in the form of embedded SWF files._
