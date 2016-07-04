@@ -24,6 +24,53 @@ Used primarily for the development software targeting the Adobe Flash Player pla
 
     * LayaFlash IDE :
      - Go to `Macros > Edit Macros...` in tab menu
-     - Open a sample project from our git :`layaair/samples/as/LayaAirSamples.as3proj`
+     - create sample `*.laya` project
 
-**Sample code:**
+  2. Sample code:
+
+```as3
+package
+{
+    import laya.display.Sprite;
+    import laya.display.Stage;
+
+    public class Sprite_DisplayImage
+    {
+        public function Sprite_DisplayImage()
+        {
+            Laya.init(550, 400);
+            Laya.stage.scaleMode = "showall";
+
+            var ape:Sprite = new Sprite();
+            //Loading our monkey
+            ape.loadImage("res/apes/monkey2.png", 220, 128);
+
+            Laya.stage.addChild(ape);
+        }
+    }
+}
+```
+
+```as3
+package
+{
+    import laya.display.Sprite;
+    import laya.display.Stage;
+
+    public class Sprite_DisplayImage
+    {
+        public function Sprite_DisplayImage()
+        {
+            Laya.init(550, 400);
+            Laya.stage.scaleMode = "showall";
+
+            var ape:Sprite = new Sprite();
+            //Loading our monkey
+            ape.loadImage("res/apes/monkey2.png", 220, 128);
+
+            Laya.stage.addChild(ape);
+        }
+    }
+}
+```
+
