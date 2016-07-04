@@ -3,9 +3,11 @@
 _FBX (Filmbox) is a proprietary file format (.fbx) developed by Kaydara and owned by Autodesk since 2006. It is used to provide interoperability between digital content creation applications. The format saw wider support from other 3D software packages such as Cinema 4D, SoftImage 3D, PowerAnimator, LightWave 3D and 3D Studio MAX._
 
 **Software requirement:**
+ * Windows 7 (32/64 bits) or newer
+
 **Software requirement:**
- * [FlashDevelop](http://www.flashdevelop.org/) or [LayaFlash IDE](http://www.layabox.com/index.php?m=content&c=index&a=lists&catid=22) : click on `立即下载` button to download
- * [LayaAir for AS3.0](http://ldc.layabox.com/index.php?m=content&c=index&a=lists&catid=28) : click on `AS版` button to download
+ * [Microsoft DirectX 9.0C](https://www.microsoft.com/en-us/download/details.aspx?id=34429) 
+ * [Visual C++ Redistributable for Visual Studio 2015](https://www.microsoft.com/en-us/download/details.aspx?id=48145) 
 
 **Installation Guide:**
   1. Integrated development environment
