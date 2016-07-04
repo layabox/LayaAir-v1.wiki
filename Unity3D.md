@@ -12,7 +12,7 @@ _Unity is a cross-platform game engine developed by Unity Technologies and used 
 **Overview**
 
 _Laya Unity plugin is an extension for Unity3d which allows you to export gameobject for LayaAir engine._
-_You are free to design and edit LayaItem.cs file, and set parameters exporter._
+_You are free to design and edit LayaItem.cs file, and set export parameters._
 
 **Installation Guide:**
   1. Download LayaAir Tools package here : [LayaAirTools]()
