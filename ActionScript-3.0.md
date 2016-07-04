@@ -1,4 +1,4 @@
-**LayaAir with ActionScript 3.0**
+**Getting start with LayaAir ActionScript 3.0**
 
 _ActionScript is an object-oriented programming language originally developed by Macromedia Inc. (since merged into Adobe Systems).
 Used primarily for the development software targeting the Adobe Flash Player platform and web pages in the form of embedded SWF files._
@@ -23,3 +23,7 @@ Used primarily for the development software targeting the Adobe Flash Player pla
      - Run it with `Alt+F5` shortcut or go to `Macro > LayaAir_AS3`
 
     * LayaFlash IDE :
+     - Go to `Macros > Edit Macros...` in tab menu
+     - Open a sample project from our git : `layaair/samples/ts/samples/Sprite_DisplayImage.ts`
+
+**Sample code:**
