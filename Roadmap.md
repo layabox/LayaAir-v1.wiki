@@ -13,7 +13,7 @@ You can share  idea, report bugs, or technical support at: [http://ask.layabox.c
 **FBX Tools Converter**
   * Next release : 
     - support multiples root bones
-    - only one layer animation is supported
+    - support multiples layer animations
 
   * Bugs & workAround : 
     - [EMPTY SECTION]
