@@ -16,6 +16,9 @@ _LayaAir is a dedicated API for games and multimedia routines modules. It can be
 **Sample & Tutorials:**
  * [LayaDev Center](http://layaair.ldc.layabox.com/demo/index.html#3DBase_SkinAnimation_MultiSubMeshSample)
 
+**Asset resources:**
+ * [Dude model archive](http://layabox.com/wikiPicture/dude.zip) : contains fbx and laya model files
+
 **Todo :**
  * [Roadmap](https://github.com/layabox/layaair/wiki/Roadmap)
 
