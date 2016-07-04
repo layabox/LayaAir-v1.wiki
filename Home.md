@@ -5,7 +5,7 @@
 _LayaAir is a dedicated API for games and multimedia routines modules. It can be integrated from different ECMAScript standard language ( ActionScript 3.0, JavaScript and TypeScript )._
 
 **Languages Documentation:**
- * [ActionScript 3.0](https://github.com/layabox/layaair/wiki/ActionScript3)
+ * [ActionScript 3.0](https://github.com/layabox/layaair/wiki/ActionScript-3.0)
  * [TypeScript](https://github.com/layabox/layaair/wiki/TypeScript)
  * [JavaScript](https://github.com/layabox/layaair/wiki/Javascript)
 
