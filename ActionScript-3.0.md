@@ -24,6 +24,6 @@ Used primarily for the development software targeting the Adobe Flash Player pla
 
     * LayaFlash IDE :
      - Go to `Macros > Edit Macros...` in tab menu
-     - Open a sample project from our git : `layaair/samples/ts/samples/Sprite_DisplayImage.ts`
+     - Open a sample project from our git :`layaair/samples/as/LayaAirSamples.as3proj`
 
 **Sample code:**
