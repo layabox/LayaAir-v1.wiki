@@ -18,18 +18,13 @@ _You are free to design and edit LayaItem.cs file, and set export parameters._
   1. Download LayaAir Tools package here : [LayaAirTools]()
   2. Put your unitypackage into your main project, then double click for extract
     * Settings files :
-     - `LayaModelConfig.ini` : 
+     - `LayaItem.cs` : 
        - _SAVEPATH_ defined default output folder, nothing means current FBX folder one. 
-        - _SUBDIVISION_ make compression model depending their bones data, useful for animated model.
         - _BONESMAX_ if previous setting _SUBDIVISION_ is true, let split our mesh with this max value.
         - _STEPUNIT_ scale your model data, advice you to use one fit "meter" unit system.
-        - STATIC you can set it to true if you want optimize your static model in render time.
   3. Convert to Laya Model engine
-    * Drag your *.FBX files into `FBXTools.exe`, you may have these following output files:
-     - `.lm` : model mesh data
-     - `.lmat` : material model data
-     - `.ani` : skeletal animation data
-     - `.lh` : hierarchy model in world position data
+    * In menu, select `LayaTools > Export Scene (输出场景)`, then in the new windows, choose the folder to export your scene
+     - [YOU MUST CHOOSE PARENT GAMEOBJECT IF YOU CHECK `Selected elements only`]
 
 **Link & resources:**
  * [unity scene archive](#) : contains unity scene and laya model files
