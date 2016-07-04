@@ -28,6 +28,7 @@ Used primarily for the development software targeting the Adobe Flash Player pla
 
   2. Sample code:
 
+* Hello Laya : 
 ```as3
 package
 {
@@ -51,6 +52,7 @@ package
 }
 ```
 
+ * Display image : 
 ```as3
 package
 {
@@ -73,4 +75,31 @@ package
     }
 }
 ```
+
+ * 3D display : 
+```as3
+package
+{
+    import laya.display.Sprite;
+    import laya.display.Stage;
+
+    public class Sprite_DisplayImage
+    {
+        public function Sprite_DisplayImage()
+        {
+            Laya.init(550, 400);
+            Laya.stage.scaleMode = "showall";
+
+            var ape:Sprite = new Sprite();
+            //Loading our monkey
+            ape.loadImage("res/apes/monkey2.png", 220, 128);
+
+            Laya.stage.addChild(ape);
+        }
+    }
+}
+```
+
+**Further more:**
+ * [Official LayaAir samples](http://layaair.ldc.layabox.com/demo/index.html#3DBase_SkinAnimation_MultiSubMeshSample)
 
