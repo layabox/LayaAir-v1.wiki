@@ -10,8 +10,8 @@ _LayaAir is a dedicated API for games and multimedia routines modules. It can be
  * [JavaScript](https://github.com/layabox/layaair/wiki/Javascript)
 
 **Tools Documentation:**
- * [FBX exporter](https://github.com/openfl/lime/wiki/FBX)
- * [Unity3D Plugin](https://github.com/openfl/lime/wiki/U3D)
+ * [FBX exporter](https://github.com/layabox/layaair/wiki/FBX)
+ * [Unity3D Plugin](https://github.com/layabox/layaair/wiki/Unity3D)
  * Flash
 
 **Sample & Tutorials:**
