@@ -20,3 +20,4 @@ Used primarily for the development software targeting the Adobe Flash Player pla
       `RunProcessCaptured|F:\LAYABOX\dev\tools\Laya.Flash\laya.js.exe;"$(ProjectPath);iflash=false"`
       ***
      - Go to "Entries" and enter the folowing command: 
+    * LayaFlash IDE :
