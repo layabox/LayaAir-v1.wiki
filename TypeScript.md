@@ -4,7 +4,7 @@ _TypeScript is a free and open source programming language developed and maintai
 Designed for development of large applications and transcompiles to JavaScript. More info at: [typescriptlang](http://www.typescriptlang.org/)_
 
 **Software requirement:**
- * [Visual Studio 2015](https://www.microsoft.com/en-us/download/details.aspx?id=48593) or [LayaFlash IDE](http://www.layabox.com/index.php?m=content&c=index&a=lists&catid=22) : click on `立即下载` button to download
+ * [Visual Studio 2015](https://www.microsoft.com/en-us/download/details.aspx?id=48593) or [LayaAir IDE](http://ldc.layabox.com/index.php?m=content&c=index&a=lists&catid=27) : click on `立即下载` button to download
  * [LayaAir for TS](http://ldc.layabox.com/index.php?m=content&c=index&a=lists&catid=28) : click on `TS版` button to download
 
 **Installation Guide:**
