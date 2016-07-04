@@ -16,7 +16,7 @@ _JavaScript is a high-level, dynamic, untyped, and interpreted programming langu
       ***
       `SaveAllModified`
 
-      `RunProcessCaptured|F:\LAYABOX\dev\tools\Laya.Flash\laya.js.exe;"$(ProjectPath);iflash=false"`
+      `RunProcessCaptured|F:\LayaAirAs3_1.0.0\as\laya.js.exe;"$(ProjectPath);iflash=false"`
       ***
      - Open a sample project from our git : `layaair/samples/as/LayaAirSamples.as3proj`
      - Run it with `Alt+F5` shortcut or go to `Macro > LayaAir_AS3`
