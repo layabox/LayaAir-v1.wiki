@@ -19,7 +19,7 @@ _FBX (Filmbox) is a proprietary file format (.fbx) developed by Kaydara and owne
         - _SUBDIVISION_ make compression model depending their bones data, useful for animated model.
         - _BONESMAX_ if previous setting _SUBDIVISION_ is true, let split our mesh with this max value.
         - _STEPUNIT_ scale your model data, advice you to use one fit "meter" unit system.
-        - STATIC you can set it to true if you want optimize your static model in render time.
+        - _STATIC_ you can set it to true if you want optimize your static model in render time.
   3. Convert to Laya Model engine
     * Drag your *.FBX files into `FBXTools.exe`, you may have these following output files:
      - `.lm` : model mesh data
