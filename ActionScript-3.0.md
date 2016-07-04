@@ -4,7 +4,7 @@ _ActionScript is an object-oriented programming language originally developed by
 Used primarily for the development software targeting the Adobe Flash Player platform and web pages in the form of embedded SWF files._
 
 **Software requirement:**
- * [FlashDevelop](http://www.flashdevelop.org/) or [LayaFlash IDE](http://www.layabox.com/index.php?m=content&c=index&a=lists&catid=22) : click on `立即下载` button to download
+ * [Visual Studio 2015](https://www.microsoft.com/en-us/download/details.aspx?id=48593) or [LayaAir IDE](http://ldc.layabox.com/index.php?m=content&c=index&a=lists&catid=27) : click on `下载` button to download
  * [LayaAir for AS3.0](http://ldc.layabox.com/index.php?m=content&c=index&a=lists&catid=28) : click on `AS版` button to download
 
 **Installation Guide:**
