@@ -31,6 +31,3 @@ _FBX (Filmbox) is a proprietary file format (.fbx) developed by Kaydara and owne
  * FBX Tools will not run if your folder contains not ASCII characters (cf. `D:/我的3D/...`)
  * Material model data can generate `.lmat` files. So characters such as / \ : + - are not allowed
 
-**Link & resources:**
- * [Dude model archive](http://layabox.com/wikiPicture/dude.zip) : contains fbx and laya model files
-
