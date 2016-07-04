@@ -16,9 +16,8 @@ _You are free to design and edit LayaItem.cs file, and set export parameters._
 
 **Installation Guide:**
   1. Download LayaAir Tools package here : [LayaAirTools]()
-  2. Extract unitypackage
+  2. Put your unitypackage into your main project, then double click for extract
     * Settings files :
-     - `config.ini` : legacy version, unused now.
      - `LayaModelConfig.ini` : 
        - _SAVEPATH_ defined default output folder, nothing means current FBX folder one. 
         - _SUBDIVISION_ make compression model depending their bones data, useful for animated model.
