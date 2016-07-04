@@ -3,7 +3,7 @@
 _JavaScript is a high-level, dynamic, untyped, and interpreted programming language. The majority of websites employ it and it is supported by all modern Web browsers without plug-ins._
 
 **Software requirement:**
- * [FlashDevelop](http://www.flashdevelop.org/) or [LayaFlash IDE](http://www.layabox.com/index.php?m=content&c=index&a=lists&catid=22) : click on `立即下载` button to download
+ * [Visual Studio 2015](https://www.microsoft.com/en-us/download/details.aspx?id=48593) or [LayaAir IDE](http://ldc.layabox.com/index.php?m=content&c=index&a=lists&catid=27) : click on `下载` button to download
  * [LayaAir for JS](http://ldc.layabox.com/index.php?m=content&c=index&a=lists&catid=28) : click on `JS版` button to download
 
 **Installation Guide:**
