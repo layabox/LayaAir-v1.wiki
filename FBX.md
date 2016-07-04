@@ -2,7 +2,7 @@
 
 _FBX (Filmbox) is a proprietary file format (.fbx) developed by Kaydara and owned by Autodesk since 2006. It is used to provide interoperability between digital content creation applications. The format saw wider support from other 3D software packages such as Cinema 4D, SoftImage 3D, PowerAnimator, LightWave 3D and 3D Studio MAX._
 
-**Software requirement:**
+**System requirement:**
  * Windows 7 (32/64 bits) or newer
 
 **Software requirement:**
@@ -10,97 +10,22 @@ _FBX (Filmbox) is a proprietary file format (.fbx) developed by Kaydara and owne
  * [Visual C++ Redistributable for Visual Studio 2015](https://www.microsoft.com/en-us/download/details.aspx?id=48145) 
 
 **Installation Guide:**
-  1. Integrated development environment
-    * FlashDevelop :
-     - Go to `Macros > Edit Macros...` in tab menu
-     - Click on `Add` Button, and choose a name (cf. LayaAir_AS3)
-     - Go to `Entries` and enter the folowing command: 
-
-      ***
-      `SaveAllModified`
-
-      `RunProcessCaptured|F:\LAYABOX\dev\tools\Laya.Flash\laya.js.exe;"$(ProjectPath);iflash=false"`
-      ***
-     - Open a sample project from our git : `layaair/samples/as/LayaAirSamples.as3proj`
-     - Run it with `Alt+F5` shortcut or go to `Macro > LayaAir_AS3`
-
-    * LayaFlash IDE :
-     - Go to `Macros > Edit Macros...` in tab menu
-     - create sample `*.laya` project
-
-  2. Sample code:
-
-* Hello Laya : 
-```as3
-package
-{
-    import laya.display.Sprite;
-    import laya.display.Stage;
-
-    public class Sprite_DisplayImage
-    {
-        public function Sprite_DisplayImage()
-        {
-            Laya.init(550, 400);
-            Laya.stage.scaleMode = "showall";
-
-            var ape:Sprite = new Sprite();
-            //Loading our monkey
-            ape.loadImage("res/apes/monkey2.png", 220, 128);
-
-            Laya.stage.addChild(ape);
-        }
-    }
-}
-```
-
- * Display 2D image : 
-```as3
-package
-{
-    import laya.display.Sprite;
-    import laya.display.Stage;
-
-    public class Sprite_DisplayImage
-    {
-        public function Sprite_DisplayImage()
-        {
-            Laya.init(550, 400);
-            Laya.stage.scaleMode = "showall";
-
-            var ape:Sprite = new Sprite();
-            //Loading our monkey
-            ape.loadImage("res/apes/monkey2.png", 220, 128);
-
-            Laya.stage.addChild(ape);
-        }
-    }
-}
-```
-
- * 3D display : 
-```as3
-package
-{
-    import laya.display.Sprite;
-    import laya.display.Stage;
-
-    public class Sprite_DisplayImage
-    {
-        public function Sprite_DisplayImage()
-        {
-            Laya.init(550, 400);
-            Laya.stage.scaleMode = "showall";
-
-            var ape:Sprite = new Sprite();
-            //Loading our monkey
-            ape.loadImage("res/apes/monkey2.png", 220, 128);
-
-            Laya.stage.addChild(ape);
-        }
-    }
-}
-```
+  1. Download LayaAir Tools package here : [LayaAirTools]()
+  2. Extract Folders
+    * Settings files :
+     - `config.ini` : legacy version, unused now.
+     - `LayaModelConfig.ini` : 
+       - _SAVEPATH_ defined default output folder, nothing means current FBX folder one. 
+       - _SUBDIVISION_ make compression model depending their bones data, useful for animated model.
+       - _BONESMAX_ if previous setting _SUBDIVISION_ is true, let split our mesh with this max value.
+       - _STEPUNIT_ scale your model data, advice you to use one fit "meter" unit system.
+       - STATIC you can set it to true if you want optimize your static model in render time.
+  3. Convert to Laya Model engine
+    * Drag your *.FBX files into `FBXTools.exe`, you may have these following output files:
+     - `.lm` : model mesh data
+     - `.lmat` : material model data
+     - `.ani` : skeletal animation data
+     - `.lh` : hierarchy model in world position data
 
 **Further more:**
  * [Official LayaAir samples](http://layaair.ldc.layabox.com/demo/index.html#3DBase_SkinAnimation_MultiSubMeshSample)
