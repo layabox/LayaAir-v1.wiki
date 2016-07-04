@@ -77,7 +77,8 @@ package
 ```
 
  * Display 2D image : 
-  - add your asset ressource `layabox.png` in `bin/h5/` folder
+  - Add your asset ressource `layabox.png` in `bin/h5/` folder,
+you can get some from [layaair-examples](https://github.com/layabox/layaair-examples)
   - then write the following code : 
 ```as3
 package
@@ -103,6 +104,9 @@ package
 ```
 
  * 3D display : 
+  - Add your asset ressource `dude-him.lm`, `dude.ani` in `bin/h5/` folder,
+you can get some from [layaair-examples](https://github.com/layabox/layaair-examples)
+  - then write the following code : 
 ```as3
 package threeDimen.primaryStage {
 	import laya.d3.Laya3D;
