@@ -19,14 +19,14 @@ Used primarily for the development software targeting the Adobe Flash Player pla
 
       `RunProcessCaptured|F:\LAYABOX\dev\tools\Laya.Flash\laya.js.exe;"$(ProjectPath);iflash=false"`
       ***
-     - Open a sample project from our git : `layaair/samples/as/LayaAirSamples.as3proj`
+     - Create a new 'AS3 Project'
+     - Go to `Project > Properties...` ,then a new window should appear. Click on `Classpaths` tab , and select your LayaAir AS3 folder (F:\LayaAirAs3_1.0.0\as\libs\src).
      - Run it with `Alt+F5` shortcut or go to `Macro > LayaAir_AS3`
 
-    * LayaFlash IDE :
-     - Go to `Macros > Edit Macros...` in tab menu
-     - create sample `*.laya` project
+    * LayaAir IDE :
+     - [EMPTY SECTION]
 
-  2. Sample code:
+  2. Run sample code:
 
 * Hello Laya : 
 ```as3
