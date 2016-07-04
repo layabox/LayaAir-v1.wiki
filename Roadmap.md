@@ -1,0 +1,34 @@
+**LayaAir RoadMap**
+
+_Our API is constantly improved and new features to come. Here is our progress status development.
+You can share  idea, report us bugs, or any technical support at: [http://ask.layabox.com](http://ask.layabox.com)_
+
+**LayaAir**
+  * Next release : 
+    - [EMPTY SECTION]
+
+  * Bugs & workAround : 
+    - [EMPTY SECTION]
+
+**FBX Tools Converter**
+  * Next release : 
+    - support multiples root bones
+    - only one layer animation is supported
+
+  * Bugs & workAround : 
+    - [EMPTY SECTION]
+
+**Unity plugin Converter**
+  * Next release : 
+    - fix world axis ( x is inversed )
+    - animation model exporter improved with multiples animation list support 
+    - particles
+    - tree
+    - terrain
+    - x86 plugin version
+    - progress status bar
+
+  * Bugs & workAround : 
+    - transform child value which contain mesh can bring some bug, temporary workaround is set position and rotation to 0.0
+
+
