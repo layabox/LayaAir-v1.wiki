@@ -52,7 +52,7 @@ package
 }
 ```
 
- * Display image : 
+ * Display 2D image : 
 ```as3
 package
 {
