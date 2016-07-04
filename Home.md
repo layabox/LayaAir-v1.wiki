@@ -20,3 +20,4 @@ _LayaAir is a dedicated API for games and multimedia routines modules. It can be
  * [Roadmap](https://github.com/layabox/layaair/wiki/Roadmap)
 
 **F.A.Q.**
+ * [EMPTY SECTION]
