@@ -27,6 +27,6 @@ _FBX (Filmbox) is a proprietary file format (.fbx) developed by Kaydara and owne
      - `.ani` : skeletal animation data
      - `.lh` : hierarchy model in world position data
 
-**Further more:**
- * [Official LayaAir samples](http://layaair.ldc.layabox.com/demo/index.html#3DBase_SkinAnimation_MultiSubMeshSample)
+**Link & resource:**
+ * [Dude model archive](http://layabox.com/wikiPicture/dude.zip) : contains fbx and laya model files
 
