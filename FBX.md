@@ -27,7 +27,7 @@ _FBX (Filmbox) is a proprietary file format (.fbx) developed by Kaydara and owne
      - `.ani` : skeletal animation data
      - `.lh` : hierarchy model in world position data
 
-** Uses and Limitations: **
+**Uses and Limitations:**
  * FBX Tools will not run if your folder contains not ASCII characters (cf. D:/我的3D/...)
  * material model data can generate `.lmat` files. So characters such as / \ : + - are not allowed
 
