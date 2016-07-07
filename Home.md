@@ -1,4 +1,4 @@
-![laya logo](http://img.ptcms.csdn.net/article/201503/18/550928081e39f_middle.jpg)
+![laya logo](http://www.layabox.com/LayaWiki/Layabox_logo-01.png)
 
 **Welcome to the layaair wiki!**
 
