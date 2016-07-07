@@ -2,6 +2,10 @@
 
 _FBX (Filmbox) is a proprietary file format (.fbx) developed by Kaydara and owned by Autodesk since 2006. It is used to provide interoperability between digital content creation applications. The format saw wider support from other 3D software packages such as Cinema 4D, SoftImage 3D, PowerAnimator, LightWave 3D, Blender and 3D Studio MAX._
 
+**Overview**
+
+_Laya convert *.FBX model based on latest official SDK : [FBX SDK version 2016.1.2 release](http://help.autodesk.com/view/FBX/2016/ENU/?guid=__files_GUID_2ADB9BCE_15EA_485F_87C2_32D43F2D219D_htm)_
+
 **System requirement:**
  * Windows 7 (32/64 bits) or newer
 
@@ -31,4 +35,5 @@ _FBX (Filmbox) is a proprietary file format (.fbx) developed by Kaydara and owne
 **Uses and Limitations:**
  * FBX Tools will not run if your folder contains not ASCII characters (cf. `D:/我的3D/...`)
  * Material model data can generate `.lmat` files. So characters such as / \ : + - are not allowed
+ * [FBX SDK version 2016.1.2 release](http://help.autodesk.com/view/FBX/2016/ENU/?guid=__files_GUID_2ADB9BCE_15EA_485F_87C2_32D43F2D219D_htm) limitations.
 
