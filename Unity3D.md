@@ -3,7 +3,7 @@
 _Unity is a cross-platform game engine developed by Unity Technologies and used to develop video games for PC, consoles, mobile devices and websites._
 
 **System requirement:**
- * Windows 7 (32/64 bits) or newer
+ * Windows 7 (64 bits) or newer
 
 **Software requirement:**
  * [Unity v5.3.3f1 or higher](http://unity3d.com/get-unity/download) 
@@ -24,7 +24,7 @@ _You are free to design and edit LayaItem.cs file, and set export parameters._
         - _STEPUNIT_ scale your model data, advice you to use one fit "meter" unit system.
   3. Convert to Laya Model engine
     * In menu, select `LayaTools > Export Scene (输出场景)`, then in the new windows, choose the folder to export your scene.
-     - [YOU MUST SELECT PARENT GAMEOBJECT IF YOU CHECK `Selected elements only`]
+     - [YOU MUST SELECT PARENT GAMEOBJECT IF YOU CHECK: `Selected elements only`]
 
 **Link & resources:**
  * [unity scene archive](#) : contains unity scene and laya model files
