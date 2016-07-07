@@ -13,7 +13,7 @@ Designed for development of large applications and transcompiles to JavaScript. 
      - [EMPTY SECTION]
 
     * LayaFlash IDE :
-     - [EMPTY SECTION]
+     - [LayaAir with TS](http://ldc.layabox.com/index.php?m=content&c=index&a=show&catid=29&id=158)
 
   2. Sample code:
 
