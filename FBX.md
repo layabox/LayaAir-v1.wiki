@@ -1,6 +1,6 @@
 **Getting started with Laya FBX Tools**
 
-_FBX (Filmbox) is a proprietary file format (.fbx) developed by Kaydara and owned by Autodesk since 2006. It is used to provide interoperability between digital content creation applications. The format saw wider support from other 3D software packages such as Cinema 4D, SoftImage 3D, PowerAnimator, LightWave 3D and 3D Studio MAX._
+_FBX (Filmbox) is a proprietary file format (.fbx) developed by Kaydara and owned by Autodesk since 2006. It is used to provide interoperability between digital content creation applications. The format saw wider support from other 3D software packages such as Cinema 4D, SoftImage 3D, PowerAnimator, LightWave 3D, Blender and 3D Studio MAX._
 
 **System requirement:**
  * Windows 7 (32/64 bits) or newer
@@ -11,11 +11,12 @@ _FBX (Filmbox) is a proprietary file format (.fbx) developed by Kaydara and owne
 
 **Installation Guide:**
   1. Download LayaAir Tools package here : [LayaAir 3D Tools](http://ldc.layabox.com/download/tools/LayaAir3DTools1.0.zip)
-  2. Extract Folders
+  2. Extract archive file in `FBXTools` folder
     * Settings files :
-     - `config.ini` : legacy version, unused now.
+     - `config.ini` : 
+       - _globalPath_ defined absolute texture path to concat with current relative texture path of your FBX. 
      - `LayaModelConfig.ini` : 
-       - _SAVEPATH_ defined default output folder, nothing means current FBX folder one. 
+       - _SAVEPATH_ defined default output converting files folder, nothing means current FBX folder one. 
         - _SUBDIVISION_ make compression model depending their bones data, useful for animated model.
         - _BONESMAX_ if previous setting _SUBDIVISION_ is true, let split our mesh with this max value.
         - _STEPUNIT_ scale your model data, advice you to use one fit "meter" unit system.
