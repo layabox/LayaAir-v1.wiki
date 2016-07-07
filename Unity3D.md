@@ -1,6 +1,6 @@
 **Getting started with Laya Unity plugin for Laya model Converter**
 
-_Unity is a cross-platform game engine developed by Unity Technologies and used to develop video games for PC, consoles, mobile devices and websites_
+_Unity is a cross-platform game engine developed by Unity Technologies and used to develop video games for PC, consoles, mobile devices and websites._
 
 **System requirement:**
  * Windows 7 (32/64 bits) or newer
@@ -16,15 +16,15 @@ _You are free to design and edit LayaItem.cs file, and set export parameters._
 
 **Installation Guide:**
   1. Download LayaAir Tools package here : [LayaAir 3D Tools](http://ldc.layabox.com/download/tools/LayaAir3DTools1.0.zip)
-  2. Put your unitypackage into your main project, then double click for extract
+  2. Put your unitypackage from `U3DToools` folder into your main unity project. Launch your project then double click our unitypackage for extraction.
     * Settings files :
      - `LayaItem.cs` : 
        - _SAVEPATH_ defined default output folder, nothing means current FBX folder one. 
         - _BONESMAX_ if previous setting _SUBDIVISION_ is true, let split our mesh with this max value.
         - _STEPUNIT_ scale your model data, advice you to use one fit "meter" unit system.
   3. Convert to Laya Model engine
-    * In menu, select `LayaTools > Export Scene (输出场景)`, then in the new windows, choose the folder to export your scene
-     - [YOU MUST CHOOSE PARENT GAMEOBJECT IF YOU CHECK `Selected elements only`]
+    * In menu, select `LayaTools > Export Scene (输出场景)`, then in the new windows, choose the folder to export your scene.
+     - [YOU MUST SELECT PARENT GAMEOBJECT IF YOU CHECK `Selected elements only`]
 
 **Link & resources:**
  * [unity scene archive](#) : contains unity scene and laya model files
