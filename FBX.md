@@ -14,7 +14,7 @@ _FBX (Filmbox) is a proprietary file format (.fbx) developed by Kaydara and owne
   2. Extract archive file in `FBXTools` folder
     * Settings files :
      - `config.ini` : 
-       - _globalPath_ defined absolute texture path to concat with current relative texture path of your FBX. nothing means relative texture path only.
+       - _globalPath_ defined absolute texture path to concat with current relative texture path of your FBX. Nothing means relative texture path only.
      - `LayaModelConfig.ini` : 
        - _SAVEPATH_ defined default output converting files folder, nothing means current FBX folder one. 
         - _SUBDIVISION_ make compression model depending their bones data, useful for animated model.
