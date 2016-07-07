@@ -15,7 +15,7 @@ _Laya Unity plugin is an extension for Unity3d which allows you to export gameob
 _You are free to design and edit LayaItem.cs file, and set export parameters._
 
 **Installation Guide:**
-  1. Download LayaAir Tools package here : [LayaAirTools]()
+  1. Download LayaAir Tools package here : [LayaAir 3D Tools](http://ldc.layabox.com/download/tools/LayaAir3DTools1.0.zip)
   2. Put your unitypackage into your main project, then double click for extract
     * Settings files :
      - `LayaItem.cs` : 
