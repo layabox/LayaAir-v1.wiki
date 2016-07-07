@@ -30,6 +30,6 @@ You can share  idea, report bugs, or technical support at: [http://ask.layabox.c
     - forced overwrite files option
 
   * Bugs & workAround : 
-    - transform child value which contain mesh can bring some bug, temporary workaround is set position and rotation to 0.0
+    - Skin mesh model : transform child value which contain mesh can bring some bug, temporary workaround is set position and rotation to 0.0
 
 
