@@ -10,7 +10,7 @@ _FBX (Filmbox) is a proprietary file format (.fbx) developed by Kaydara and owne
  * [Visual C++ Redistributable for Visual Studio 2015](https://www.microsoft.com/en-us/download/details.aspx?id=48145) 
 
 **Installation Guide:**
-  1. Download LayaAir Tools package here : [LayaAirTools]()
+  1. Download LayaAir Tools package here : [LayaAir 3D Tools](http://ldc.layabox.com/download/tools/LayaAir3DTools1.0.zip)
   2. Extract Folders
     * Settings files :
      - `config.ini` : legacy version, unused now.
