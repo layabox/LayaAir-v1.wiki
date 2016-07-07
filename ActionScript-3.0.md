@@ -24,7 +24,7 @@ Used primarily for the development software targeting the Adobe Flash Player pla
      - Run it with `Alt+F5` shortcut or go to `Macro > LayaAir_AS3`
 
     * LayaAir IDE :
-     - [EMPTY SECTION]
+     - [LayaAir IDE with AS3.0](http://ldc.layabox.com/index.php?m=content&c=index&a=show&catid=29&id=159)
 
   2. Run sample code:
 
