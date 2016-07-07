@@ -12,7 +12,7 @@ _JavaScript is a high-level, dynamic, untyped, and interpreted programming langu
      - [EMPTY SECTION]
 
     * LayaFlash IDE :
-    - [LayaAir IDE with AS3.0](http://ldc.layabox.com/index.php?m=content&c=index&a=show&catid=29&id=128)
+     - [LayaAir IDE with AS3.0](http://ldc.layabox.com/index.php?m=content&c=index&a=show&catid=29&id=128)
 
   2. Sample code:
 
