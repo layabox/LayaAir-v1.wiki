@@ -15,7 +15,7 @@ You can share  idea, report bugs, or technical support at: [http://ask.layabox.c
     - support multiples layer animations
 
   * Bugs & workAround : 
-    - [EMPTY SECTION]
+    - *.lh json files need be fixed, same case as "Bugs & workAround" of Unity plugin Converter
 
 **Unity plugin Converter**
   * Next release : 
