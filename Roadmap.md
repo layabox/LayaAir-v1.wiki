@@ -12,7 +12,6 @@ You can share  idea, report bugs, or technical support at: [http://ask.layabox.c
 
 **FBX Tools Converter**
   * Next release : 
-    - support multiples root bones
     - support multiples layer animations
 
   * Bugs & workAround : 
@@ -20,7 +19,6 @@ You can share  idea, report bugs, or technical support at: [http://ask.layabox.c
 
 **Unity plugin Converter**
   * Next release : 
-    - fix world axis ( x is inversed )
     - animation model exporter improved with multiples animation list support 
     - particles
     - tree
