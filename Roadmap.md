@@ -10,12 +10,13 @@ You can share  idea, report bugs, or technical support at: [http://ask.layabox.c
   * Bugs & workAround : 
     - [EMPTY SECTION]
 
-**FBX Tools Converter**
+**FBX Tools Converter 1.18**
   * Next release : 
     - support multiples layer animations
 
   * Bugs & workAround : 
     - *.lh json files need be fixed, same case as "Bugs & workAround" of Unity plugin Converter
+    - *.mat files can have overwrite problem if you set up same material name. You can name it differently before the fix in next release.
 
 **Unity plugin Converter**
   * Next release : 
