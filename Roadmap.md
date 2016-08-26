@@ -15,12 +15,13 @@ You can share  idea, report bugs, or technical support at: [http://ask.layabox.c
     - support multiples layer animations
 
   * Bugs & workAround : 
-    - *.lh json files need be fixed, same case as "Bugs & workAround" of Unity plugin Converter
+    - *.lh json files need be fixed, same case havr "Bugs & workAround" from Unity plugin Converter
     - *.mat files can have overwrite problem if you set up same material name. You can name it differently before the fix in next release.
 
-**Unity plugin Converter**
+**Unity plugin Converter 0.36**
   * Next release : 
-    - animation model exporter improved with multiples animation list support 
+    - T-Pose instead 1st keyframe animation baking
+    - Animation model exporter improved with multiples animation list support 
     - particles
     - tree
     - terrain
