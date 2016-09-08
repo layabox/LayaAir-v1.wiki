@@ -9,10 +9,6 @@ _Laya convert *.FBX model based on latest official SDK : [FBX SDK version 2016.1
 **System requirement:**
  * Windows 7 (32/64 bits) or newer
 
-**Software requirement:**
- * [Microsoft DirectX 9.0C](https://www.microsoft.com/en-us/download/details.aspx?id=34429) 
- * [Visual C++ Redistributable for Visual Studio 2015](https://www.microsoft.com/en-us/download/details.aspx?id=48145) 
-
 **Installation Guide:**
   1. Download LayaAir Tools package here : [LayaAir 3D Tools](http://ldc.layabox.com/download/tools/LayaAir3DTools1.0.zip)
   2. Extract archive file in `FBXTools` folder
@@ -33,7 +29,7 @@ _Laya convert *.FBX model based on latest official SDK : [FBX SDK version 2016.1
      - `.lh` : hierarchy model in world position data
 
 **Uses and Limitations:**
- * FBX Tools will not run if your folder contains not ASCII characters (cf. `D:/我的3D/...`)
+ * FBX Tools can support chinese and no-ASCII characters (cf. `D:/我的3D/...`)
  * Material model data can generate `.lmat` files. So characters such as / \ : + - are not allowed
  * [FBX SDK version 2016.1.2 release](http://help.autodesk.com/view/FBX/2016/ENU/?guid=__files_GUID_2ADB9BCE_15EA_485F_87C2_32D43F2D219D_htm) limitations.
 
