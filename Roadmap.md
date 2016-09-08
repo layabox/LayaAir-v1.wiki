@@ -15,7 +15,7 @@ You can share  idea, report bugs, or technical support at: [http://ask.layabox.c
     - support multiples layer animations
 
   * Bugs & workAround : 
-    - bones name skinned to one mesh should be unique
+    - bones name skinned to mesh should be unique
     - *.mat files can have overwrite problem if you set up same material name. You can name it differently before the fix in next release.
 
 **Unity plugin Converter 0.37**
