@@ -10,15 +10,15 @@ You can share  idea, report bugs, or technical support at: [http://ask.layabox.c
   * Bugs & workAround : 
     - [EMPTY SECTION]
 
-**FBX Tools Converter 1.18**
+**FBX Tools Converter 1.22**
   * Next release : 
     - support multiples layer animations
 
   * Bugs & workAround : 
-    - *.lh json files need be fixed, same case havr "Bugs & workAround" from Unity plugin Converter
+    - bones name skinned to one mesh should be unique
     - *.mat files can have overwrite problem if you set up same material name. You can name it differently before the fix in next release.
 
-**Unity plugin Converter 0.36**
+**Unity plugin Converter 0.37**
   * Next release : 
     - T-Pose instead 1st keyframe animation baking
     - Animation model exporter improved with multiples animation list support 
