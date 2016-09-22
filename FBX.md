@@ -21,12 +21,15 @@ _Laya convert *.FBX model based on latest official SDK : [FBX SDK version 2016.1
         - _BONESMAX_ if previous setting _SUBDIVISION_ is true, let split our mesh with this max value.
         - _STEPUNIT_ scale your model data, advice you to use one fit "meter" unit system.
         - _STATIC_ you can set it to true if you want optimize your static model in render time.
+        - _COMPRESS_ compression data for skin animation, use 0.0 for no compression.
   3. Convert to Laya Model engine
     * Drag your *.FBX files into `FBXTools.exe`, you may have these following output files:
      - `.lm` : model mesh data
      - `.lmat` : material model data
-     - `.ani` : skeletal animation data
-     - `.lh` : hierarchy model in world position data
+     - `.lsani` : skeletal animation data
+     - `.lrani` : transform animation data
+     - `.lcani` : camera animation data
+     - `.lh` : hierarchy scene   model in world position data
 
 **Uses and Limitations:**
  * FBX Tools can support chinese and no-ASCII characters (cf. `D:/我的3D/...`)
