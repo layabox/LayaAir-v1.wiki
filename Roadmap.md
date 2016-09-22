@@ -13,6 +13,7 @@ You can share  idea, report bugs, or technical support at: [http://ask.layabox.c
 **FBX Tools Converter 1.25**
   * Next release : 
     - support multiples layer animations
+    - support camera animation
 
   * Bugs & workAround : 
     - [EMPTY SECTION]
