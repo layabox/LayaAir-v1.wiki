@@ -1,3 +1,5 @@
+**Current version : 1.25**
+
 **Getting started with Laya FBX Tools**
 
 _FBX (Filmbox) is a proprietary file format (.fbx) developed by Kaydara and owned by Autodesk since 2006. It is used to provide interoperability between digital content creation applications. The format saw wider support from other 3D software packages such as Cinema 4D, SoftImage 3D, PowerAnimator, LightWave 3D, Blender and 3D Studio MAX._
