@@ -18,11 +18,11 @@ _Laya convert *.FBX model based on latest official SDK : [FBX SDK version 2016.1
      - `config.ini` : 
        - _globalPath_ defined absolute texture path to concat with current relative texture path of your FBX. Nothing means relative texture path only.
      - `LayaModelConfig.ini` : 
-       - _SAVEPATH_ defined default output converting files folder, nothing means current FBX folder one. 
-        - _SUBDIVISION_ make compression model depending their bones data, useful for animated model.
-        - _BONESMAX_ if previous setting _SUBDIVISION_ is true, let split our mesh with this max value.
+       - _SAVEPATH_ defined default output converting files folder, nothing means current FBX folder one.  **(F:\LAYABOX\asset\mymodels)**
+        - _SUBDIVISION_ make compression model depending their bones data, useful for animated model. **(1 for true, 0 for false)**
+        - _BONESMAX_ if previous setting _SUBDIVISION_ is true, let split our mesh with this max value. **(advice 21 for iOS, 24 for Android)**
         - _STEPUNIT_ scale your model data, advice you to use one fit "meter" unit system.
-        - _STATIC_ you can set it to true if you want optimize your static model in render time.
+        - _STATIC_ you can set it to true if you want optimize your static model in render time. **(1 for true, 0 for false)**
         - _COMPRESS_ compression data for skin animation, use 0.0 for no compression.
   3. Convert to Laya Model engine
     * Drag your *.FBX files into `FBXTools.exe`, you may have these following output files:
