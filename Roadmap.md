@@ -3,7 +3,7 @@
 _Our API is constantly improved and new features to come. Here is our progress status development.
 You can share  idea, report bugs, or technical support at: [http://ask.layabox.com](http://ask.layabox.com)_
 
-**LayaAir**
+**LayaAir** [Official release web page (CN)](http://ldc.layabox.com/index.php?m=content&c=index&a=lists&catid=28)
   * Next release : 
     - [EMPTY SECTION]
 
