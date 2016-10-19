@@ -10,7 +10,7 @@ You can share  idea, report bugs, or technical support at: [http://ask.layabox.c
   * Bugs & workAround : 
     - [EMPTY SECTION]
 
-**FBX Tools Converter 1.25**
+**FBX Tools Converter 1.28**
   * Next release : 
     - support multiples layer animations
     - support camera animation
@@ -18,7 +18,7 @@ You can share  idea, report bugs, or technical support at: [http://ask.layabox.c
   * Bugs & workAround : 
     - [EMPTY SECTION]
 
-**Unity plugin Converter 0.37**
+**Unity plugin Converter 0.38**
   * Next release : 
     - T-Pose instead 1st keyframe animation baking
     - Animation model exporter improved with multiples animation list support 
