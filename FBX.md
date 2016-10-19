@@ -12,7 +12,7 @@ _Laya convert *.FBX model based on latest official SDK : [FBX SDK version 2016.1
  * Windows 7 (32/64 bits) or newer
 
 **Installation Guide:**
-  1. Download LayaAir Tools package here : [LayaAir 3D Tools](http://ldc.layabox.com/download/tools/LayaAir3DTools1.0.zip)
+  1. Download LayaAir FBX Tools package here : [FBXTools](http://ldc.layabox.com/download/tools/LayaAir3DConvertTools.zip)
   2. Extract archive file in `FBXTools` folder
     * Settings files :
      - `config.ini` : 
