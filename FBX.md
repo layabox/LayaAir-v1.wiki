@@ -1,4 +1,4 @@
-**Current version : 1.26**
+**Current version : 1.28**
 
 **Getting started with Laya FBX Tools**
 
@@ -24,6 +24,7 @@ _Laya convert *.FBX model based on latest official SDK : [FBX SDK version 2016.1
         - _STEPUNIT_ scale your model data, advice you to use one fit "meter" unit system.
         - _STATIC_ you can set it to true if you want optimize your static model in render time. **(1 for true, 0 for false)**
         - _COMPRESS_ compression data for skin animation, use 0.0 for no compression.
+        - _TANGENT_ use for bump mapping light effect, 3 setting values possible **(Import/Calculate/None)**
   3. Convert to Laya Model engine
     * Drag your *.FBX files into `FBXTools.exe`, you may have these following output files:
      - `.lm` : model mesh data
