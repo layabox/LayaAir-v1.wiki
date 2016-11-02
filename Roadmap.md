@@ -10,7 +10,7 @@ You can share  idea, report bugs, or technical support at: [http://ask.layabox.c
   * Bugs & workAround : 
     - [EMPTY SECTION]
 
-**FBX Tools Converter 1.28**
+**FBX Tools Converter 1.30**
   * Next release : 
     - support multiples layer animations
     - support camera animation
@@ -18,10 +18,9 @@ You can share  idea, report bugs, or technical support at: [http://ask.layabox.c
   * Bugs & workAround : 
     - [EMPTY SECTION]
 
-**Unity plugin Converter 0.38**
+**Unity plugin Converter 0.41**
   * Next release : 
-    - T-Pose instead 1st keyframe animation baking
-    - Animation model exporter improved with multiples animation list support 
+    - Multiples root animation
     - particles
     - tree
     - terrain
@@ -30,6 +29,6 @@ You can share  idea, report bugs, or technical support at: [http://ask.layabox.c
     - forced overwrite files option
 
   * Bugs & workAround : 
-    - Skin mesh model : transform child value which contain mesh can bring some bug, temporary workaround is set position and rotation to 0.0
+    - [EMPTY SECTION]
 
 
