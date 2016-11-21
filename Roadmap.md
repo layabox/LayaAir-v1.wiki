@@ -21,8 +21,6 @@ You can share  idea, report bugs, or technical support at: [http://ask.layabox.c
 
 **Unity plugin Converter 0.42**
   * Next release : 
-    - Multiples root animation
-    - particles
     - tree
     - terrain
     - x86 plugin version
