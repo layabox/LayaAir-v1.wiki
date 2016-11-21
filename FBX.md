@@ -1,4 +1,4 @@
-**Current version : 1.30**
+**Current version : 1.34**
 
 **Getting started with Laya FBX Tools**
 
