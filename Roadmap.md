@@ -10,15 +10,16 @@ You can share  idea, report bugs, or technical support at: [http://ask.layabox.c
   * Bugs & workAround : 
     - [EMPTY SECTION]
 
-**FBX Tools Converter 1.30**
+**FBX Tools Converter 1.34**
   * Next release : 
+    - consider all dummy node of the scene (not linked with the mesh)
     - support multiples layer animations
     - support camera animation
 
   * Bugs & workAround : 
     - [EMPTY SECTION]
 
-**Unity plugin Converter 0.41**
+**Unity plugin Converter 0.42**
   * Next release : 
     - Multiples root animation
     - particles
