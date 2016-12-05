@@ -10,7 +10,7 @@ You can share  idea, report bugs, or technical support at: [http://ask.layabox.c
   * Bugs & workAround : 
     - [EMPTY SECTION]
 
-**FBX Tools Converter 1.34**
+**FBX Tools Converter 1.40**
   * Next release : 
     - consider all dummy node of the scene (not linked with the mesh)
     - support multiples layer animations
@@ -19,7 +19,7 @@ You can share  idea, report bugs, or technical support at: [http://ask.layabox.c
   * Bugs & workAround : 
     - [EMPTY SECTION]
 
-**Unity plugin Converter 0.42**
+**Unity plugin Converter 0.46**
   * Next release : 
     - tree
     - terrain
