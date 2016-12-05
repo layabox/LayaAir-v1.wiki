@@ -1,3 +1,5 @@
+**Current version : 1.46**
+
 **Getting started with Laya Unity plugin for Laya model Converter**
 
 _Unity is a cross-platform game engine developed by Unity Technologies and used to develop video games for PC, consoles, mobile devices and websites._
