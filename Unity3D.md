@@ -11,7 +11,7 @@ _You are free to design and edit LayaItem.cs file, and set export parameters._
  * Windows 7 (64 bits) or newer
 
 **Software requirement:**
- * [Unity v5.3.3f1 or higher](http://unity3d.com/get-unity/download) 
+ * [Unity v5.5.0f3 or higher](http://unity3d.com/get-unity/download) 
  * [Visual C++ Redistributable for Visual Studio 2015](https://www.microsoft.com/en-us/download/details.aspx?id=48145) 
 
 **Installation Guide:**
