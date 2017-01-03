@@ -1,4 +1,4 @@
-**Current version : 0.47**
+**Current version : 0.48**
 
 **Getting started with Laya Unity plugin for Laya model Converter**
 
