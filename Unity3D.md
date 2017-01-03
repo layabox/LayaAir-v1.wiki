@@ -17,8 +17,8 @@ _You are free to design and edit LayaItem.cs file, and set export parameters._
  * [Visual C++ Redistributable for Visual Studio 2015](https://www.microsoft.com/en-us/download/details.aspx?id=48145) 
 
 **Installation Guide:**
-  1. Download LayaAir Tools package here : [LayaAir 3D Tools](http://ldc.layabox.com/download/tools/LayaAir3DTools1.0.zip)
-  2. Put your unitypackage from `U3DToools` folder into your main unity project. Launch your project then double click our unitypackage for extraction.
+  1. Download LayaAir Tools package here : [LayaUnity Plugin](http://ldc.layabox.com/download/tools/LayaAir3DConvertTools.zip)
+  2. Put your unitypackage from `U3DTools` folder into your main unity project. Launch your project then double click our unitypackage for extraction.
     * Settings files :
      - `LayaItem.cs` : 
        - _SAVEPATH_ defined default output folder, nothing means current FBX folder one. 
