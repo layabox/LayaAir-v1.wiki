@@ -1,4 +1,4 @@
-**Current version : 1.43**
+**Current version : 1.45**
 
 **Getting started with Laya FBX Tools**
 
@@ -35,6 +35,7 @@ _Laya convert *.FBX model based on latest official SDK : [FBX SDK version 2016.1
      - `.lh` : hierarchy scene   model in world position data
 
 **Uses and Limitations:**
+ * Spline not supported yet
  * FBX Tools can support chinese and no-ASCII characters (cf. `D:/我的3D/...`)
  * Material model data can generate `.lmat` files. So characters such as / \ : + - are not allowed
  * [FBX SDK version 2016.1.2 release](http://help.autodesk.com/view/FBX/2016/ENU/?guid=__files_GUID_2ADB9BCE_15EA_485F_87C2_32D43F2D219D_htm) limitations ,  such as UV keyframe animation.
